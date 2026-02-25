@@ -1,0 +1,9 @@
+gradio
+openai
+pdfplumber
+supabase
+python-dotenv
+tiktoken
+aiofiles
+scikit-learn
+numpy
